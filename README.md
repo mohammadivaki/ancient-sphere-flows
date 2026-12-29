@@ -49,8 +49,7 @@ For Theorems 1.2 and 4.1 and Remark 4.3 we use [smooth local coordinates](Ancien
 
 ## Formalization Notes
 
-1. On p. 60, in the last gradient term in the evolution of $w_i^j$, the numerator $h_j^i$ should read $h_i^j$. The proof uses only the diagonal terms.
-2. On p. 72, in the proof of Theorem 1.2, both occurrences of $(-T_S,-T)$ should read $(-T_S,T)$, as in Lemma 6.5.
+On p. 72, in the proof of Theorem 1.2, both occurrences of $(-T_S,-T)$ should read $(-T_S,T)$, as in Lemma 6.5.
 
 ## Build and Verification
 
