@@ -1,0 +1,23 @@
+name = "ancient_sphere_flows"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["AncientSphere"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0"
+
+[[require]]
+name = "harnack_flows"
+git = "https://github.com/mohammadivaki/harnack-curvature-flows.git"
+rev = "355326c0544f19557b5ee2a9c4b41928b8fc2200"
+
+[[lean_lib]]
+name = "AncientSphere"
+allowNonModules = true
