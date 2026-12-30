@@ -25,7 +25,7 @@ Let $T_S$ be the lifespan of the maximal strictly convex spherical solution. A s
 
 [AncientSphere.lean](AncientSphere.lean) imports the project. The declarations belong to the namespace `AncientSphere`.
 
-<details open>
+<details>
 <summary>Statements and proofs</summary>
 
 - **§1.** In [Assumption 1.1](AncientSphere/Assumptions.lean) we deduce monotonicity on the closed cone from (iii) and continuity. In [Theorem 1.2](AncientSphere/SmoothConvex.lean), we take the upper limit on the interval of the maximal spherical solution. Its finiteness is equivalent to a uniform bound on the mean curvature for all sufficiently early times.
@@ -38,7 +38,8 @@ Let $T_S$ be the lifespan of the maximal strictly convex spherical solution. A s
 
 </details>
 
-### Geometric data
+<details>
+<summary>Geometric data</summary>
 
 For Theorems 1.2 and 4.1 and Remark 4.3 we use [smooth local coordinates](AncientSphere/LocalChart.lean) on a compact parameter space. Each slice parametrizes the boundary of a [spherical convex body](AncientSphere/ConvexBoundary.lean). We represent the body by the cone over it. In these coordinates the normal points inwards and the velocity is $F$ times this normal.
 
@@ -46,6 +47,8 @@ For Theorems 1.2 and 4.1 and Remark 4.3 we use [smooth local coordinates](Ancien
 - **Proposition 3.4.** For a [smooth strictly convex ancient immersion](AncientSphere/HarnackImmersion.lean) with outward unit normal, we construct the principal frames and verify the hypotheses of the Harnack estimate. [Applying the resulting curvature bound to Theorem 1.2](AncientSphere/HarnackClassification.lean) gives a separate corollary.
 - **Theorem 4.1 and Remark 4.3.** We construct [local principal frames](AncientSphere/BundlePrincipal.lean) and prove the [smooth spectral representation](AncientSphere/SpectralExtension.lean) needed in the maximum principle. The estimates in Remark 4.2 follow from the proof of Theorem 4.1. The alternative derivation from the curvature ball estimates of [1] is not included.
 - **Theorem 4.4.** From a smooth embedded periodic curve bounding a convex region on the sphere, we obtain the [Frenet equations](AncientSphere/CurveFrenet.lean) and prove that the [polar angle](AncientSphere/CurveAzimuth.lean) makes [one turn](AncientSphere/CurveFrame.lean).
+
+</details>
 
 ## Formalization Notes
 
